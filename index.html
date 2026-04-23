@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Muhammad Arrafi Khaibar</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      background: linear-gradient(135deg, #87CEEB, #4facfe);
+      color: #fff;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 10%;
+    }
+
+    header h1 {
+      font-size: 1.5rem;
+    }
+
+    nav a {
+      color: white;
+      margin-left: 20px;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    .hero {
+      height: 90vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 20px;
+    }
+
+    .hero h2 {
+      font-size: 3rem;
+      margin-bottom: 20px;
+    }
+
+    .hero p {
+      font-size: 1.2rem;
+      max-width: 600px;
+      margin-bottom: 30px;
+    }
+
+    .btn {
+      background: white;
+      color: #4facfe;
+      padding: 12px 25px;
+      border-radius: 25px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: #e6f2ff;
+    }
+
+    section {
+      padding: 60px 10%;
+      background: white;
+      color: #333;
+    }
+
+    section h3 {
+      text-align: center;
+      margin-bottom: 30px;
+      font-size: 2rem;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: #f5faff;
+      padding: 20px;
+      border-radius: 15px;
+      text-align: center;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #4facfe;
+    }
+
+    @media (max-width: 768px) {
+      .hero h2 {
+        font-size: 2rem;
+      }
+
+      header {
+        flex-direction: column;
+      }
+
+      nav {
+        margin-top: 10px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Muhammad Arrafi Khaibar</h1>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <div class="hero">
+    <h2>Selamat Datang</h2>
+    <p>Website pribadi Muhammad Arrafi Khaibar. Tempat berbagi informasi, karya, dan pengalaman.</p>
+    <a href="#about" class="btn">Mulai</a>
+  </div>
+
+  <section id="about">
+    <h3>Tentang Saya</h3>
+    <p style="text-align:center; max-width:700px; margin:auto;">Saya adalah seseorang yang tertarik pada teknologi, desain, dan pengembangan web. Landing page ini dibuat sebagai contoh tampilan modern, sederhana, dan responsif.</p>
+  </section>
+
+  <section id="services">
+    <h3>Layanan</h3>
+    <div class="cards">
+      <div class="card">
+        <h4>Web Design</h4>
+        <p>Membuat desain website modern dan menarik.</p>
+      </div>
+      <div class="card">
+        <h4>Development</h4>
+        <p>Mengembangkan website yang cepat dan responsif.</p>
+      </div>
+      <div class="card">
+        <h4>Consulting</h4>
+        <p>Membantu solusi digital untuk kebutuhan Anda.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 Muhammad Arrafi Khaibar</p>
+  </footer>
+
+</body>
+</html>
